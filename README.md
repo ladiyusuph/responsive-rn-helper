@@ -522,8 +522,6 @@ The logic behind the hooks is exported as pure functions, handy for tests or non
 
 ---
 
----
-
 # Testing
 
 This project is tested with BrowserStack.
